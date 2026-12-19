@@ -8,7 +8,7 @@ export default function Results({results, userInput}){
                     <tr>
                         <th>Year</th>
                         <th>Investment Value</th>
-                        <th>Interest</th>
+                        <th>Interest(Year)</th>
                         <th>Total Interest</th>
                         <th>Invested Capital</th>
                     </tr>

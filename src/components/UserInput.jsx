@@ -2,6 +2,7 @@ export default function UserInput({userInput, onChange}){
     return(
         <section id="user-input">
             <div className="input-group">
+                <div>
                 <label>Initial Investment</label>
                 <input type="number"
                 value={userInput.initialInvestment}
@@ -9,17 +10,20 @@ export default function UserInput({userInput, onChange}){
                     onChange('initialInvestment', event.target.value)
                 }
                />
+               </div>
 
-                <label>Annual Investment</label>
+                <div><label>Annual Investment</label>
                 <input type="number"
                 value={userInput.annualInvestment}
                 onChange={(event)=>
                     onChange('annualInvestment', event.target.value)
                 }
                 />
+                </div>
             </div>
 
             <div className="input-group">
+                <div>
                 <label>Expected Return</label>
                 <input type="number"
                 value={userInput.expectedReturn}
@@ -27,7 +31,10 @@ export default function UserInput({userInput, onChange}){
                     onChange('expectedReturn', event.target.value)
                 }
                 />
+                </div>
 
+
+                <div>
                 <label>Duration</label>
                 <input type="number"
                 value={userInput.duration}
@@ -35,6 +42,7 @@ export default function UserInput({userInput, onChange}){
                     onChange('duration', event.target.value)
                 }
                 />
+                </div>
             </div>
 
         </section>
