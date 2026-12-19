@@ -27,7 +27,12 @@ function App() {
     <>
        <Header/>
        <UserInput userInput={userInput} onChange={handleChange}/>
-       <Results results={results} userInput={userInput}/>
+        {userInput.duration<1 ? (
+        <p className="center">Please enter a duration greater than 0</p>
+        ):(
+          <Results results={results} userInput={userInput}/>
+        
+       )}
     </>
   );
 }
