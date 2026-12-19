@@ -84,6 +84,9 @@ body {
   color: #c2e9e0;
 }
 
+#result table {
+  margin: 0 auto;
+}
 .center {
   text-align: center;
 }
